@@ -39,9 +39,6 @@ class Config:
 
     # ── Train / test split (train: everything strictly before
     #    test_start; test: test_start..test_end inclusive).
-    #    test_start is 2024-01-20 (not 2024-01-19) because the GFS
-    #    data for every station starts at 2024-01-20 — using
-    #    2024-01-19 left a 1-day gap that GFS couldn't cover. ────────
     test_start: pd.Timestamp = pd.Timestamp("2024-07-21")
     test_end: pd.Timestamp = pd.Timestamp("2026-07-21")
 
